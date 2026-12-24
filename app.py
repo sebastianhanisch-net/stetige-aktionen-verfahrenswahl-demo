@@ -287,7 +287,7 @@ $J(K) = \lim_{T\to\infty} \tfrac1T \sum_t \mathbb E\,[x_t^\top Q x_t + u_t^\top 
 **Die vier Verfahren.**
 *Modell:* Daten $(x_t, u_t, x_{t+1})$ sammeln, $[A\;B]$ mit kleinsten Quadraten schätzen, Riccati-Gleichung lösen.
 *Kritiker:* eine quadratische Bewertung $Q(x,u)$ aus den Daten schätzen (LSTD), dann $K = H_{uu}^{-1} H_{ux}$.
-*REINFORCE:* die Regel mit Rauschen $\sigma$ ausführen und $K$ entlang des geschätzten Gradienten verschieben.
+*REINFORCE:* die Regel mit Rauschen $\sigma$ ausführen und $K$ entlang des geschätzten Gradienten verschieben. In Anlehnung an Williams (1992): Restkosten je Schritt, Basislinie aus demselben Stapel, normierte, natürliche oder gekappte Schritte; die Sätze der Arbeit werden nicht in Anspruch genommen.
 *Zufallssuche:* $K$ in zufällige Richtungen verschieben, die Versuche vergleichen, in die besten Richtungen schreiten.
 
 **Literatur.** Die Verfahren und ihre Quellen stehen in den Demos der Reihe, die diese hier zusammenführt.

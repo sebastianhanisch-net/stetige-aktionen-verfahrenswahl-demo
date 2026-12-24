@@ -39,6 +39,7 @@ sättigenden Antrieb liegt er dahinter. An der engen Stellgrenze |u| ≤ 0,2 hä
   Gradient: σ aus {0,1; 0,3; 1}, normierter oder natürlicher Schritt mit je drei Längen (natürlich gekappt bei 0,1), Basislinie quadratisch oder je Zeit (4 Wagen: nur je Zeit), Episoden zu 10, 20, 50,
   4 Episoden je Verbesserung. Zufallssuche: fünf Schrittweiten, drei Versuchsgrößen, (Richtungen, beste) aus {(2, 2), (8, 4), (32, 16)}, Versuche zu 10, 20, 50.
 - **Zufall:** SplitMix64. Die Messungen liegen vorgerechnet in `sav_daten.json` (`python tools/sav_erzeugen.py`, Prüfen mit `--check`).
+- **Zum Namen:** „REINFORCE“ steht hier für ein Verfahren in Anlehnung an Williams (1992, Machine Learning 8, 229–256, Abschnitte 4 bis 6), nicht für dessen Verfahren unverändert: Die Demo verrechnet je Schritt die Restkosten der Episode (in der Arbeit: eine Bewertung am Episodenende, den Fall je Schritt deutet sie nur an) und schätzt die Basislinie aus demselben Stapel (dort darf die Basislinie nicht von den Ausgaben der Politik abhängen). Auch normierte, natürliche oder gekappte Schritte gehen über ihre Form hinaus (dort hängt die Schrittweite höchstens von den Gewichten und der Zeit ab). Die Sätze der Arbeit nimmt die Demo deshalb nicht in Anspruch.
 
 ## Befunde
 
